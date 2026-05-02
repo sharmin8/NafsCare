@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>নামাজ ট্র‍্যাকার</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="app">
+<div class="hdr">
+  <b>🕌 NafsCare</b>
+  <button onclick="logout()">লগআউট</button>
+</div>
+<div class="con">
+  <div class="gcard">
+    <div><h2 id="gname">আস-সালামু আলাইকুম</h2><p>দৈনিক নামাজ ট্র‍্যাক করুন</p></div>
+    <div class="pb"><b id="pct">০%</b><span>অগ্রগতি</span></div>
+  </div>
+  <div class="pgwrap">
+    <div class="pgbar"><div class="pgfill" id="pgfill" style="width:0%"></div></div>
+    <div class="pglbl" id="pglbl">০ / ৫ নামাজ</div>
+  </div>
+  <div class="pbox" id="pbox">
+    <div class="ptop">
+      <span>🌸 মাসিক সাইকেল চলছে?</span>
+      <button class="tog" id="ptog" onclick="toggleP()"></button>
+    </div>
+    <div class="ddays" id="ddays"></div>
+  </div>
+  <div class="plist" id="plist"></div>
+</div>
+<nav class="nav">
+  <button class="ni on"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 21h18M5 21V7l8-4 8 4v14M9 21v-4h6v4"/></svg><span>নামাজ</span></button>
+  <button class="ni" onclick="location.href='tasbih.html'"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg><span>তাসবিহ</span></button>
+  <button class="ni" onclick="location.href='dua.html'"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg><span>দুআ</span></button>
+</nav>
+</div><script src="app.js"></script></body></html>
